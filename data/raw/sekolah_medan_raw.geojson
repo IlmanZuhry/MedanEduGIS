@@ -1,0 +1,7116 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-27T12:42:59Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/228684111",
+      "properties": {
+        "@id": "way/228684111",
+        "amenity": "school",
+        "name": "Sekolah Swasta Mulia Pretama",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6295406,
+          3.5150655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/228767987",
+      "properties": {
+        "@id": "way/228767987",
+        "amenity": "school",
+        "name": "Singapore School Medan ( SIS ) Royal Sumatera Campus",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6437434,
+          3.5259282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/228772156",
+      "properties": {
+        "@id": "way/228772156",
+        "amenity": "school",
+        "name": "Sekolah Swasta Islam MTS.amal Shaleh Maedan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6339575,
+          3.52083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/228919083",
+      "properties": {
+        "@id": "way/228919083",
+        "amenity": "school",
+        "source": "Survey 06 July 2013",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6183051,
+          3.5045569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/228968738",
+      "properties": {
+        "@id": "way/228968738",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6626862,
+          3.5641553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/229238534",
+      "properties": {
+        "@id": "way/229238534",
+        "amenity": "school",
+        "name": "Yayasan Timbul Jaya",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.633032,
+          3.510548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/246152859",
+      "properties": {
+        "@id": "way/246152859",
+        "addr:city": "Medan",
+        "addr:housenumber": "37",
+        "addr:postcode": "20234",
+        "addr:street": "Perintis Kemerdekaan",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Perguruan Kristen Methodist Indonesia 3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6878466,
+          3.5992944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/246152996",
+      "properties": {
+        "@id": "way/246152996",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Gedung Laboratorium Methodist-3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6883576,
+          3.598992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/246155211",
+      "properties": {
+        "@id": "way/246155211",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Irama Musik Studio",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6795238,
+          3.5888531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/265390903",
+      "properties": {
+        "@id": "way/265390903",
+        "amenity": "school",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6949923,
+          3.5667463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/265390908",
+      "properties": {
+        "@id": "way/265390908",
+        "amenity": "school",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.695161,
+          3.5668601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267113075",
+      "properties": {
+        "@id": "way/267113075",
+        "amenity": "school",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6954278,
+          3.5668602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267115406",
+      "properties": {
+        "@id": "way/267115406",
+        "access:roof": "no",
+        "amenity": "school",
+        "building": "house",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:walls": "brick",
+        "name": "Pergururan Alwashliyah",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6950602,
+          3.5662363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267127766",
+      "properties": {
+        "@id": "way/267127766",
+        "amenity": "school",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6952251,
+          3.5665036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267138154",
+      "properties": {
+        "@id": "way/267138154",
+        "amenity": "school",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6934373,
+          3.5634091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267138156",
+      "properties": {
+        "@id": "way/267138156",
+        "access:roof": "no",
+        "addr:full": "Jalan Turi / H. Bahrum Jamil",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": ">500",
+        "name": "SD Negeri 064030 Kecamatan Medan Kota",
+        "type:id": "SD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.693543,
+          3.5631018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267138157",
+      "properties": {
+        "@id": "way/267138157",
+        "amenity": "school",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6936913,
+          3.5634778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267138158",
+      "properties": {
+        "@id": "way/267138158",
+        "access:roof": "no",
+        "addr:full": "Jalan Turi / H. Bahrum Jamil",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": ">500",
+        "name": "SD Negeri 060820",
+        "type:id": "SD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6936955,
+          3.5632099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267138168",
+      "properties": {
+        "@id": "way/267138168",
+        "amenity": "school",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6936573,
+          3.5635706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267157118",
+      "properties": {
+        "@id": "way/267157118",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "2",
+        "building:roof": "tin",
+        "building:walls": "brick",
+        "name": "Perguruan Al-Ittidiyah",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6953678,
+          3.5666716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267157754",
+      "properties": {
+        "@id": "way/267157754",
+        "access:roof": "no",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "2",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "500",
+        "name": "Parulian Medan",
+        "type:id": "SD,SMP,SMA,SMK",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6931083,
+          3.5659137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267157755",
+      "properties": {
+        "@id": "way/267157755",
+        "amenity": "school",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6929775,
+          3.5662881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267157756",
+      "properties": {
+        "@id": "way/267157756",
+        "amenity": "school",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6930886,
+          3.5660272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267157757",
+      "properties": {
+        "@id": "way/267157757",
+        "amenity": "school",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6931264,
+          3.5665376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267277055",
+      "properties": {
+        "@id": "way/267277055",
+        "amenity": "school",
+        "building": "yes",
+        "check_date": "2024-12-25",
+        "name": "Prime One School Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6947786,
+          3.5387297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/270038121",
+      "properties": {
+        "@id": "way/270038121",
+        "amenity": "school",
+        "name": "SDN IMPRES 064992",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6955132,
+          3.5426671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/275292166",
+      "properties": {
+        "@id": "way/275292166",
+        "amenity": "school",
+        "name": "Medan International School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6322367,
+          3.5242211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/275294003",
+      "properties": {
+        "@id": "way/275294003",
+        "addr:city": "Kota Medan",
+        "addr:province": "Sumatera Utara",
+        "addr:street": "Jalan Setia Budi",
+        "amenity": "school",
+        "name": "Pesantren Ar-Raudatul Hasanah",
+        "official_name": "Pesantren Ar-Raudatul Hasanah",
+        "operator:type": "private",
+        "religion": "muslim",
+        "school:boarding": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6217521,
+          3.5251164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288136481",
+      "properties": {
+        "@id": "way/288136481",
+        "amenity": "school",
+        "name": "SMAN 5 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6983957,
+          3.5653548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288407044",
+      "properties": {
+        "@id": "way/288407044",
+        "addr:city": "medan",
+        "addr:street": "Jln. Air Bersih",
+        "amenity": "school",
+        "building:levels": "0",
+        "name": "Sekolah YAPIM",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6995457,
+          3.5600289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288593533",
+      "properties": {
+        "@id": "way/288593533",
+        "access:roof": "yes",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "2",
+        "building:roof": "concrete",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "1000",
+        "name": "Yayasan Perguruan Ksatria Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6963085,
+          3.5701889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288593822",
+      "properties": {
+        "@id": "way/288593822",
+        "access:roof": "no",
+        "amenity": "school",
+        "building": "school",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "name": "Taman Pendidikan Islam",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6997576,
+          3.564382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288593823",
+      "properties": {
+        "@id": "way/288593823",
+        "access:roof": "no",
+        "amenity": "school",
+        "building": "school",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "name": "Taman Pendidikan Islam",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6994642,
+          3.5643507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288594409",
+      "properties": {
+        "@id": "way/288594409",
+        "access:roof": "no",
+        "amenity": "school",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "200",
+        "name": "SD Swasta Muhammadiyah 2",
+        "type:id": "SD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6967184,
+          3.5712866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288594410",
+      "properties": {
+        "@id": "way/288594410",
+        "access:roof": "yes",
+        "amenity": "school",
+        "building:levels": "3",
+        "building:roof": "tile",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "200",
+        "name": "SMP Swasta Muhammadiyah 2",
+        "type:id": "SMP",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6968121,
+          3.5711441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288598392",
+      "properties": {
+        "@id": "way/288598392",
+        "access:roof": "yes",
+        "addr:full": "Jalan HM Joni",
+        "amenity": "school",
+        "building:levels": "3",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "1000",
+        "name": "Yayasan",
+        "type:id": "TK,SD,SMP,SMA",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.699775,
+          3.5677289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288600072",
+      "properties": {
+        "@id": "way/288600072",
+        "access:roof": "no",
+        "amenity": "school",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "500",
+        "name": "SD Negeri",
+        "type:id": "SD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6454695,
+          3.6115513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288650342",
+      "properties": {
+        "@id": "way/288650342",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.671789,
+          3.6438008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288667256",
+      "properties": {
+        "@id": "way/288667256",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Bimbel Adzkia STAN",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6617093,
+          3.5809193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288667409",
+      "properties": {
+        "@id": "way/288667409",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Duta Harapan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6626464,
+          3.580863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288669522",
+      "properties": {
+        "@id": "way/288669522",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Wella School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6604987,
+          3.5524982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288718141",
+      "properties": {
+        "@id": "way/288718141",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD Negeri Percobaan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6578195,
+          3.5758802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288720867",
+      "properties": {
+        "@id": "way/288720867",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP - SMA Kemala Bhayangkari 1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6587622,
+          3.5729433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288743660",
+      "properties": {
+        "@id": "way/288743660",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP 26",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6806836,
+          3.5302248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/289687591",
+      "properties": {
+        "@id": "way/289687591",
+        "amenity": "school",
+        "name": "PAUD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6914412,
+          3.5458705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/289693005",
+      "properties": {
+        "@id": "way/289693005",
+        "amenity": "school",
+        "name": "Perguruan WR. Supratman",
+        "name:etymology:wikidata": "Q1144049",
+        "name:etymology:wikipedia": "id:Wage Rudolf Soepratman",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6903583,
+          3.5846989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/292602210",
+      "properties": {
+        "@id": "way/292602210",
+        "amenity": "school",
+        "name": "SD NEGRI 064679",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6418503,
+          3.5836776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/292809860",
+      "properties": {
+        "@id": "way/292809860",
+        "access:roof": "no",
+        "addr:full": "Jl. Yossudarso",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tile",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "400",
+        "name": "SDN 060947",
+        "type:id": "SD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6632387,
+          3.6385498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/292809861",
+      "properties": {
+        "@id": "way/292809861",
+        "access:roof": "no",
+        "addr:full": "Jl. Yossudarso",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "400",
+        "name": "SDN 060947",
+        "type:id": "SD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6631546,
+          3.6387816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/292809862",
+      "properties": {
+        "@id": "way/292809862",
+        "access:roof": "no",
+        "addr:full": "Jl. Yossudarso",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "1",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "400",
+        "name": "SDN 060947",
+        "type:id": "SD",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6633537,
+          3.6387042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/292971990",
+      "properties": {
+        "@id": "way/292971990",
+        "amenity": "school",
+        "name": "SMP Diana",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7043022,
+          3.5703581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/331853180",
+      "properties": {
+        "@id": "way/331853180",
+        "amenity": "school",
+        "name": "Yayasan Perguruan Buddhis Bodhicitta",
+        "religion": "buddhist",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7094201,
+          3.5883627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/331856260",
+      "properties": {
+        "@id": "way/331856260",
+        "amenity": "school",
+        "name": "Yayasan Perguruan Jenderal Sudirman",
+        "name:etymology:wikidata": "Q2367329",
+        "name:etymology:wikipedia": "id:Soedirman",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7108807,
+          3.5870621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/337409447",
+      "properties": {
+        "@id": "way/337409447",
+        "amenity": "school",
+        "name": "Perguruan Letjen S. Parman",
+        "name:etymology:wikidata": "Q2603618",
+        "name:etymology:wikipedia": "id:Siswondo Parman",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6974426,
+          3.5878042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/337409448",
+      "properties": {
+        "@id": "way/337409448",
+        "amenity": "school",
+        "name": "Perguruan Wiyata Dharma",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6953388,
+          3.5884023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/340638282",
+      "properties": {
+        "@id": "way/340638282",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6806883,
+          3.630126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/387082210",
+      "properties": {
+        "@id": "way/387082210",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Pucca Learning Center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7075777,
+          3.5842996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/426015843",
+      "properties": {
+        "@id": "way/426015843",
+        "amenity": "school",
+        "building": "yes",
+        "name": "High Scope Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6562139,
+          3.5509525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/435324548",
+      "properties": {
+        "@id": "way/435324548",
+        "amenity": "school",
+        "building": "yes",
+        "name": "YP Winfield",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6902885,
+          3.5984761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474275507",
+      "properties": {
+        "@id": "way/474275507",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD Swasta Santo Thomas 5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6643265,
+          3.5806838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474275513",
+      "properties": {
+        "@id": "way/474275513",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Santo Nicholas School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6666151,
+          3.5802439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/474283588",
+      "properties": {
+        "@id": "way/474283588",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Yayasan Pendidikan Gereja Methodist Indonesia Wilayah 1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6705486,
+          3.5789995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/505277804",
+      "properties": {
+        "@id": "way/505277804",
+        "amenity": "school",
+        "education": "school",
+        "name": "SMK Negeri 13 Medan",
+        "school:type_idn": "smk",
+        "wikidata": "Q123393752",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6793407,
+          3.7324016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523180251",
+      "properties": {
+        "@id": "way/523180251",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SPN Sampali Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6953996,
+          3.6229704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/540587985",
+      "properties": {
+        "@id": "way/540587985",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMA Panca Budi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6457211,
+          3.5894699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/549601727",
+      "properties": {
+        "@id": "way/549601727",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMK Pelayaran Hang Tuah Belawan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6819489,
+          3.7855784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/549863660",
+      "properties": {
+        "@id": "way/549863660",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Sekolah Santo Ignasius Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6626448,
+          3.5277561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/550932486",
+      "properties": {
+        "@id": "way/550932486",
+        "amenity": "school",
+        "amenity_1": "kindergarten",
+        "building": "yes",
+        "name": "Perguruan Islam Al Amjad",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6288399,
+          3.5858573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/556530617",
+      "properties": {
+        "@id": "way/556530617",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Yayasan Fajar Islam Sekolah Namira",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6283187,
+          3.5592254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/560413653",
+      "properties": {
+        "@id": "way/560413653",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Bharlind School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6290142,
+          3.5254351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/561618152",
+      "properties": {
+        "@id": "way/561618152",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP Negeri 1 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.618764,
+          3.5640646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/564132676",
+      "properties": {
+        "@id": "way/564132676",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMA St Ignatius",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6626951,
+          3.5280918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/568366642",
+      "properties": {
+        "@id": "way/568366642",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMK Negeri 9 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6209504,
+          3.5896618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577449434",
+      "properties": {
+        "@id": "node/577449434",
+        "amenity": "school",
+        "email": "infokom@uisu.ac.id",
+        "fax": "+62 61 7869790",
+        "name": "universitas islam sumatera utara",
+        "phone": "+62 61 7869790",
+        "website": "https://www.uisu.ac.id"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6936458,
+          3.5622847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577457709",
+      "properties": {
+        "@id": "node/577457709",
+        "amenity": "school",
+        "name": "SD Abdi Sukma"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6914284,
+          3.5455789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577458131",
+      "properties": {
+        "@id": "node/577458131",
+        "amenity": "school",
+        "name": "Madrasah Al Falah"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6925871,
+          3.5470245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577459204",
+      "properties": {
+        "@id": "node/577459204",
+        "amenity": "school",
+        "name": "PAUD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6914426,
+          3.5458786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577459205",
+      "properties": {
+        "@id": "node/577459205",
+        "addr:housenumber": "12B",
+        "addr:postcode": "20217",
+        "addr:street": "Jl. STM",
+        "amenity": "school",
+        "email": "smkn2medan@yahoo.co.id",
+        "name": "STM 1",
+        "name:en": "SMK NEGERI 3 MEDAN",
+        "phone": "+62 61 7865520",
+        "website": "http://www.smkn2medan.sch.id"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6906688,
+          3.5508484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577459206",
+      "properties": {
+        "@id": "node/577459206",
+        "addr:housenumber": "12A",
+        "addr:postcode": "20217",
+        "addr:street": "Jl. STM",
+        "amenity": "school",
+        "email": "smkn2medan@yahoo.co.id",
+        "name": "STM 4",
+        "name:en": "BENGKEL SMK NEGERI 2 MEDAN",
+        "phone": "+62 61 7865520",
+        "website": "http://www.smkn2medan.sch.id"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6906688,
+          3.5514588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577459207",
+      "properties": {
+        "@id": "node/577459207",
+        "addr:housenumber": "12A",
+        "addr:postcode": "20217",
+        "addr:street": "Jl. STM",
+        "amenity": "school",
+        "email": "smkn2medan@yahoo.co.id",
+        "name": "SMEA 3",
+        "name:en": "SMK NEGERI 2 MEDAN",
+        "phone": "+62 61 7865520",
+        "website": "http://www.smkn2medan.sch.id"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6906473,
+          3.5502809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577459297",
+      "properties": {
+        "@id": "node/577459297",
+        "amenity": "school",
+        "name": "SD 060812"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6914091,
+          3.5491351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577459302",
+      "properties": {
+        "@id": "node/577459302",
+        "amenity": "school",
+        "name": "STM Ntah Apa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6928798,
+          3.5500923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577463342",
+      "properties": {
+        "@id": "node/577463342",
+        "amenity": "school",
+        "name": "Pesantren"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6823181,
+          3.5261799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577463693",
+      "properties": {
+        "@id": "node/577463693",
+        "amenity": "school",
+        "name": "SD Negeri 21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6991553,
+          3.5433526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/577493625",
+      "properties": {
+        "@id": "node/577493625",
+        "amenity": "school",
+        "name": "SMA Negeri 2 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6823066,
+          3.5462767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629308304",
+      "properties": {
+        "@id": "way/629308304",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMA Negeri 2 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.682126,
+          3.5460564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629309079",
+      "properties": {
+        "@id": "way/629309079",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Sekolah National Plus Cita Luhur",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6731676,
+          3.5720103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629323695",
+      "properties": {
+        "@id": "way/629323695",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP Negeri 10 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6638245,
+          3.5613411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629367555",
+      "properties": {
+        "@id": "way/629367555",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Northern Green School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6686089,
+          3.5753008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629369015",
+      "properties": {
+        "@id": "way/629369015",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Nurul Fikri",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6610366,
+          3.5753097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629369051",
+      "properties": {
+        "@id": "way/629369051",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Ganesha Operation Darat",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6627157,
+          3.5764682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629369071",
+      "properties": {
+        "@id": "way/629369071",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Nanyang Zhi Hui School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6635094,
+          3.5764256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629377832",
+      "properties": {
+        "@id": "way/629377832",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Prosus Inten Sei Batu Rata",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6602655,
+          3.5776072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629377859",
+      "properties": {
+        "@id": "way/629377859",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Bimbel Talenta Victory Institute",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6596271,
+          3.5774379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629377921",
+      "properties": {
+        "@id": "way/629377921",
+        "amenity": "school",
+        "building": "yes",
+        "name": "One Science Institute OSCI",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6604586,
+          3.5763464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629425860",
+      "properties": {
+        "@id": "way/629425860",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Batari School Serayu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6469134,
+          3.5768289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629458115",
+      "properties": {
+        "@id": "way/629458115",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Edu Lab Tasbih",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6372441,
+          3.5689124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629903980",
+      "properties": {
+        "@id": "way/629903980",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP Negeri 6 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7021103,
+          3.5654959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/629910199",
+      "properties": {
+        "@id": "way/629910199",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMA Islam Plus Adzkia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6943174,
+          3.6159064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/630061492",
+      "properties": {
+        "@id": "way/630061492",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD Islam Terpadu Yayasan Ummi Aida",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7087739,
+          3.6221883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/630152919",
+      "properties": {
+        "@id": "way/630152919",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD Negeri 060856 Medan Perjuangan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6910758,
+          3.60246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/630231409",
+      "properties": {
+        "@id": "way/630231409",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Noble School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6855077,
+          3.60584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/630373631",
+      "properties": {
+        "@id": "way/630373631",
+        "amenity": "school",
+        "building": "yes",
+        "name": "MDA Muhammadiyah 27 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6827806,
+          3.6063183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/630373847",
+      "properties": {
+        "@id": "way/630373847",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Perguruan Gadjah Mada",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6819411,
+          3.6037502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/630732996",
+      "properties": {
+        "@id": "way/630732996",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Sekolah Lentera Harapan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7140894,
+          3.5920609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/630769384",
+      "properties": {
+        "@id": "way/630769384",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD Hikmatul Fadhillah",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7184587,
+          3.5808139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/630800617",
+      "properties": {
+        "@id": "way/630800617",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Thomas Alva Edison School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7149269,
+          3.5819075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/631132727",
+      "properties": {
+        "@id": "way/631132727",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP Negeri 23 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7202085,
+          3.5700821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/631141138",
+      "properties": {
+        "@id": "way/631141138",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Perguruan Islam An - Nizam",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7180594,
+          3.5769976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/631423921",
+      "properties": {
+        "@id": "way/631423921",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Perguruan Muhammadiyah Cabang Tanjung Sari Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6358936,
+          3.5586455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/631695778",
+      "properties": {
+        "@id": "way/631695778",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD RK Budi Luhur",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7108239,
+          3.5864813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/631696530",
+      "properties": {
+        "@id": "way/631696530",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD HKBP Maranatha",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7092044,
+          3.5897814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/631930469",
+      "properties": {
+        "@id": "way/631930469",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Sekolah Parulian 3 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7102589,
+          3.5367908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/633353158",
+      "properties": {
+        "@id": "way/633353158",
+        "amenity": "school",
+        "amenity_1": "kindergarten",
+        "building": "yes",
+        "name": "Perguruan TK - SD - SMP Advent 2 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6515148,
+          3.5667822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/633353840",
+      "properties": {
+        "@id": "way/633353840",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMKN 8 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6464783,
+          3.566289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/633854679",
+      "properties": {
+        "@id": "way/633854679",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SDS HKBP Pendidikan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7072572,
+          3.5697011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/634548445",
+      "properties": {
+        "@id": "way/634548445",
+        "access:roof": "no",
+        "addr:city": "Medan",
+        "addr:full": "Hm. joni",
+        "amenity": "school",
+        "building": "yes",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "2",
+        "building:material": "concrete",
+        "building:roof": "tin",
+        "building:structure": "confined_masonry",
+        "capacity:persons": "50-100",
+        "isced:level": "1",
+        "name": "SLB Karya Murni",
+        "official_name": "Sekolah Luar Biasa Karya Murni",
+        "operator:type": "private",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7024426,
+          3.5682077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/634549073",
+      "properties": {
+        "@id": "way/634549073",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD Muhammadiyah 08",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7082201,
+          3.5766583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/635012264",
+      "properties": {
+        "@id": "way/635012264",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Pesantren Al Kautsar Al Akbar Kota Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7200408,
+          3.5644886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/635012309",
+      "properties": {
+        "@id": "way/635012309",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Perguruan Islam Amalia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7208734,
+          3.5656101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/635012487",
+      "properties": {
+        "@id": "way/635012487",
+        "amenity": "school",
+        "building": "yes",
+        "check_date": "2026-10-24",
+        "name": "SMA Katolik Trisakti",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7201058,
+          3.5664747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/635012488",
+      "properties": {
+        "@id": "way/635012488",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD Swasta St. Antonius VI Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7205967,
+          3.5667444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/635346953",
+      "properties": {
+        "@id": "way/635346953",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMA Negeri 14 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7177449,
+          3.5613816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636008028",
+      "properties": {
+        "@id": "way/636008028",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMPN 8 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7014173,
+          3.5626396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636008449",
+      "properties": {
+        "@id": "way/636008449",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD Gracia Sustain",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7033726,
+          3.5630742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636327791",
+      "properties": {
+        "@id": "way/636327791",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMKN 7 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6913586,
+          3.5497348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636327795",
+      "properties": {
+        "@id": "way/636327795",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Yayasan Perguruan Sriwijaya",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6865095,
+          3.5404363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636328377",
+      "properties": {
+        "@id": "way/636328377",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Yayasan Perguruan Wage Rudolf Supratman 2",
+        "name:etymology:wikidata": "Q1144049",
+        "name:etymology:wikipedia": "id:Wage Rudolf Soepratman",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6876715,
+          3.5457504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636350156",
+      "properties": {
+        "@id": "way/636350156",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP Negeri 2 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6878357,
+          3.5550066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636439523",
+      "properties": {
+        "@id": "way/636439523",
+        "amenity": "school",
+        "building": "yes",
+        "name": "STMIK Triguna Dharma",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6603085,
+          3.5414131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636439899",
+      "properties": {
+        "@id": "way/636439899",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP HKBP Padang Bulan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6581302,
+          3.543398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636461191",
+      "properties": {
+        "@id": "way/636461191",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Prims Mandiri",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6636315,
+          3.542743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636542626",
+      "properties": {
+        "@id": "way/636542626",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMK Telkom Sandhy Putra",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6210395,
+          3.5232875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636710926",
+      "properties": {
+        "@id": "way/636710926",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMK Swasta Imelda",
+        "school": "vocational",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6766104,
+          3.6222826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636763910",
+      "properties": {
+        "@id": "way/636763910",
+        "amenity": "school",
+        "building": "yes",
+        "name": "MIN Medan Barat",
+        "religion": "muslim",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6707468,
+          3.6111675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636887172",
+      "properties": {
+        "@id": "way/636887172",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Perguruan Kristen Methodist Indonesia Methodist 5",
+        "website": "https://sekolah.data.kemdikbud.go.id/index.php/chome/profil/87d2cd6f-68e5-4065-bbb9-9b7c87919919",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6582326,
+          3.6062927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/636906397",
+      "properties": {
+        "@id": "way/636906397",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP SMA SMK Al-Fattah Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.686152,
+          3.6291596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/637152976",
+      "properties": {
+        "@id": "way/637152976",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP Swasta Hosana",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6834834,
+          3.64065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/637239982",
+      "properties": {
+        "@id": "way/637239982",
+        "addr:city": "Medan",
+        "addr:postcode": "20241",
+        "addr:street": "Jalan K.L. Yos Sudarso, Gg.Famili, Tanjung Mulia",
+        "amenity": "school",
+        "building:levels": "2",
+        "description": "Sekolah Swasta TRI MURNI berdiri sejak tahun 1985. Mengelola tingkat TK, SD, SMP dan SMA www.trimurnischool.org Telp : (061) 6617530",
+        "email": "trimurni@trimurnischool.org",
+        "grades": "0-12",
+        "layer": "1",
+        "name": "Sekolah Swasta TRI MURNI",
+        "phone": "+62 61-6617530",
+        "website": "https://www.trimurnischool.org/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6678884,
+          3.637972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/637547129",
+      "properties": {
+        "@id": "way/637547129",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP Nasrani 3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6515037,
+          3.6021829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/640824016",
+      "properties": {
+        "@id": "way/640824016",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMA Islam Ulun Nuha Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6762349,
+          3.5280803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/648627726",
+      "properties": {
+        "@id": "way/648627726",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMA Negeri 4 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.655129,
+          3.5971902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/648628326",
+      "properties": {
+        "@id": "way/648628326",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Rainbow School of Joy",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6503376,
+          3.5988394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/650698075",
+      "properties": {
+        "@id": "way/650698075",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMK Negeri 6 Medan",
+        "school": "vocational",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6906656,
+          3.5923794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/650699054",
+      "properties": {
+        "@id": "way/650699054",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMK Farmasi Apipsu",
+        "school": "vocational",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6909417,
+          3.5919023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/650699662",
+      "properties": {
+        "@id": "way/650699662",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Perguruan Husni Thamrin",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6941762,
+          3.5955537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/650710958",
+      "properties": {
+        "@id": "way/650710958",
+        "amenity": "school",
+        "building": "school",
+        "name": "Sekolah Guang Min Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6584922,
+          3.5988181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/650841370",
+      "properties": {
+        "@id": "way/650841370",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Harford Institute",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6668452,
+          3.5998294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/650851321",
+      "properties": {
+        "@id": "way/650851321",
+        "amenity": "school",
+        "building": "school",
+        "name": "SDN 060841 & 060842",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.664912,
+          3.5986385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/650851482",
+      "properties": {
+        "@id": "way/650851482",
+        "amenity": "school",
+        "building": "school",
+        "name": "SD Negeri 060848",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.665763,
+          3.5990261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/651091809",
+      "properties": {
+        "@id": "way/651091809",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMK Dharma Analitikan Medan Program Keahlian Kesehatan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.70464,
+          3.6261634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/671002133",
+      "properties": {
+        "@id": "way/671002133",
+        "access:roof": "yes",
+        "addr:city": "MEDAN",
+        "addr:full": "Jl. Gedung Arca",
+        "amenity": "school",
+        "building": "yes",
+        "building:condition": "good",
+        "building:floor": "cement",
+        "building:levels": "4",
+        "building:material": "brick",
+        "building:roof": "tin",
+        "building:structure": "confined_masonry",
+        "capacity:persons": "lebih dari 500",
+        "name": "SMK DWIWARNA",
+        "operator:type": "private",
+        "school:type_idn": "sma",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.69638,
+          3.5674108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/674862053",
+      "properties": {
+        "@id": "way/674862053",
+        "amenity": "school",
+        "building": "school",
+        "name": "Bangun Insan Mandiri School",
+        "name:id": "Sekolah Bangun Insan Mandiri",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6781667,
+          3.6076565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/677820695",
+      "properties": {
+        "@id": "way/677820695",
+        "amenity": "school",
+        "name": "Yayasan Methodist Pelita Kasih",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6901417,
+          3.6362674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/680498834",
+      "properties": {
+        "@id": "way/680498834",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6782477,
+          3.6073841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/796429832",
+      "properties": {
+        "@id": "way/796429832",
+        "addr:city": "Medan",
+        "addr:housenumber": "35",
+        "addr:postcode": "20222",
+        "addr:street": "Jalan Tuasan",
+        "amenity": "school",
+        "name": "Perguruan Islam Al - Ulum",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6983539,
+          3.6164394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/907707390",
+      "properties": {
+        "@id": "way/907707390",
+        "amenity": "school",
+        "name": "SD Negeri",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6322134,
+          3.6114713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/907707391",
+      "properties": {
+        "@id": "way/907707391",
+        "amenity": "school",
+        "name": "SMP Negeri 18",
+        "operator": "Government",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6328058,
+          3.6116634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/907707392",
+      "properties": {
+        "@id": "way/907707392",
+        "amenity": "school",
+        "denomination": "methodist",
+        "grades": "6-8",
+        "name": "Sekolah Methodist",
+        "operator": "Methodist",
+        "operator:type": "public",
+        "religion": "christian",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6332079,
+          3.6101203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/907707393",
+      "properties": {
+        "@id": "way/907707393",
+        "amenity": "school",
+        "grades": "6-12",
+        "name": "SD Negeri",
+        "operator": "Government",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6361296,
+          3.6139951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/907707394",
+      "properties": {
+        "@id": "way/907707394",
+        "amenity": "school",
+        "name": "Sekolah Dasar Negeri",
+        "operator": "Government",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.636081,
+          3.6123408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/907707395",
+      "properties": {
+        "@id": "way/907707395",
+        "amenity": "school",
+        "name": "SMA Negeri 12",
+        "operator": "Government",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6410309,
+          3.6123428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959593027",
+      "properties": {
+        "@id": "way/959593027",
+        "addr:city": "Medan",
+        "addr:housenumber": "9",
+        "addr:postcode": "20236",
+        "addr:street": "Jalan Adam Malik",
+        "amenity": "school",
+        "grades": "0-6",
+        "name": "PG/TK-SD Kalam Kudus 1 Medan",
+        "phone": "+6261 4149003",
+        "religion": "christian",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6684398,
+          3.5951136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/959610146",
+      "properties": {
+        "@id": "way/959610146",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMK Multi Karya",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6916884,
+          3.5520111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/960632624",
+      "properties": {
+        "@id": "way/960632624",
+        "amenity": "school",
+        "building": "yes",
+        "name": "TK - SD - SMP - Perguruan Katolik Assisi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.62385,
+          3.5328287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/960662648",
+      "properties": {
+        "@id": "way/960662648",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP - SMA St. Thomas 3 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6334769,
+          3.5947612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961445489",
+      "properties": {
+        "@id": "way/961445489",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Madrasah Tarbiyah Al Islamiyah",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6863399,
+          3.5579908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961445920",
+      "properties": {
+        "@id": "way/961445920",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP-SMA Santa Maria Medan",
+        "school": "high_school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6814341,
+          3.5848983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961445921",
+      "properties": {
+        "@id": "way/961445921",
+        "amenity": "school",
+        "building": "yes",
+        "name": "TK Santo Yoseph Medan",
+        "school": "kindergarten",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6817535,
+          3.5850198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961461505",
+      "properties": {
+        "@id": "way/961461505",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Yayasan Kartika Jaya Cabang I Bukit Barisan Kartika I - 1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6663138,
+          3.585238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961484044",
+      "properties": {
+        "@id": "way/961484044",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Ganesha Operation Hayam Wuruk",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6645688,
+          3.5813644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961484052",
+      "properties": {
+        "@id": "way/961484052",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Bimbel Medica Petisan Hulu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6650052,
+          3.5809996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961488327",
+      "properties": {
+        "@id": "way/961488327",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Yayasan Perguruan Kartini Medan",
+        "name:etymology:wikidata": "Q1373764",
+        "name:etymology:wikipedia": "id:Kartini",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6976949,
+          3.5762423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961512358",
+      "properties": {
+        "@id": "way/961512358",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Perguruan Islam Cendekia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.628378,
+          3.5930163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961547066",
+      "properties": {
+        "@id": "way/961547066",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD Santo Thomas 2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6412519,
+          3.5922847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961555843",
+      "properties": {
+        "@id": "way/961555843",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMA Negeri 18 Medan",
+        "school": "high_school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6934198,
+          3.5876933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961760121",
+      "properties": {
+        "@id": "way/961760121",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Global Prima National Plus School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6865941,
+          3.5717174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961788807",
+      "properties": {
+        "@id": "way/961788807",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD - SMP Muhammadiyah 01 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6945756,
+          3.5824533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961831272",
+      "properties": {
+        "@id": "way/961831272",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Yayasan Perguruan Hang Kesturi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6882392,
+          3.5808947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961857236",
+      "properties": {
+        "@id": "way/961857236",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Super Kids",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.678754,
+          3.5985933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961860228",
+      "properties": {
+        "@id": "way/961860228",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMK Telkom 2 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.699247,
+          3.5727211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961904112",
+      "properties": {
+        "@id": "way/961904112",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Sekolah Budi Murni Medan",
+        "school": "high_school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6797462,
+          3.5992503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/962091261",
+      "properties": {
+        "@id": "way/962091261",
+        "amenity": "school",
+        "building": "school",
+        "name": "Picket Fence Preschool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.669896,
+          3.5889744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/962097304",
+      "properties": {
+        "@id": "way/962097304",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMA Santo Thomas 1 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6683398,
+          3.5887936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/962103281",
+      "properties": {
+        "@id": "way/962103281",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMPN 13 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6982336,
+          3.5893358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/963796865",
+      "properties": {
+        "@id": "way/963796865",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Bimbingan Belajar Quantum Creative",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6598575,
+          3.5829145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/968045438",
+      "properties": {
+        "@id": "way/968045438",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Edulab",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6750086,
+          3.5774288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/968045522",
+      "properties": {
+        "@id": "way/968045522",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Picket Fence Preschool Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6765003,
+          3.57416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/970842854",
+      "properties": {
+        "@id": "way/970842854",
+        "amenity": "school",
+        "name": "SMK Negeri 12 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.695185,
+          3.7534784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/992103774",
+      "properties": {
+        "@id": "way/992103774",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMA Kartika 1-2 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6386663,
+          3.6064919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/992103787",
+      "properties": {
+        "@id": "way/992103787",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP Kartika 1-2 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6396996,
+          3.6064125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/992353606",
+      "properties": {
+        "@id": "way/992353606",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD - SMP - SMA - SMK Perguruan Ar Rahman",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6199736,
+          3.6053308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/993596492",
+      "properties": {
+        "@id": "way/993596492",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Pineapple Premier School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6544998,
+          3.6075722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/993806154",
+      "properties": {
+        "@id": "way/993806154",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Yayasan Pendidikan Shafiyyatul Amaliyyah",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6429057,
+          3.5681788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/993807763",
+      "properties": {
+        "@id": "way/993807763",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMP Al Musabbihin",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6387941,
+          3.5688204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/993846922",
+      "properties": {
+        "@id": "way/993846922",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMK Farmasi Pharmaca",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6495278,
+          3.6010413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/995101770",
+      "properties": {
+        "@id": "way/995101770",
+        "amenity": "school",
+        "building": "school",
+        "name": "Sekolah Medan Mulia",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6287348,
+          3.5878638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/998413669",
+      "properties": {
+        "@id": "way/998413669",
+        "amenity": "school",
+        "name": "SD Negeri 060843",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6704646,
+          3.6207962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/998417353",
+      "properties": {
+        "@id": "way/998417353",
+        "addr:city": "Medan",
+        "addr:housenumber": "3",
+        "addr:postcode": "20238",
+        "addr:street": "Jalan Budi Kemasyarakatan",
+        "amenity": "school",
+        "grades": "10-12",
+        "name": "SMA Negeri 3 Medan",
+        "website": "https://www.sman3medan.sch.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6720579,
+          3.6209997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/998685843",
+      "properties": {
+        "@id": "way/998685843",
+        "addr:city": "Medan",
+        "addr:housenumber": "7",
+        "addr:postcode": "20232",
+        "addr:street": "Jalan Letkol. Martinus Lubis",
+        "amenity": "school",
+        "grades": "7-12",
+        "name": "SMP-SMA Sutomo 1 Medan",
+        "name:etymology:wikidata": "Q3181117",
+        "name:etymology:wikipedia": "id:Sutomo",
+        "operator": "Yayasan Perguruan Sutomo",
+        "operator:type": "private",
+        "website": "https://www.sutomo-mdn.sch.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6871732,
+          3.5916218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/998685844",
+      "properties": {
+        "@id": "way/998685844",
+        "addr:city": "Medan",
+        "addr:housenumber": "55",
+        "addr:street": "Jalan M.H. Thamrin",
+        "amenity": "school",
+        "name": "PG-TK-SD Sutomo 1 Medan",
+        "name:etymology:wikidata": "Q3181117",
+        "name:etymology:wikipedia": "id:Sutomo",
+        "operator": "Yayasan Perguruan Sutomo",
+        "operator:type": "private",
+        "website": "https://www.sutomo-mdn.sch.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6900259,
+          3.5917956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1017047114",
+      "properties": {
+        "@id": "way/1017047114",
+        "addr:city": "Medan",
+        "addr:housenumber": "10",
+        "addr:postcode": "20113",
+        "addr:street": "Jalan Mayang",
+        "amenity": "school",
+        "grades": "7-12",
+        "name": "SMP - SMA Kristen Kalam Kudus 1 Medan",
+        "name:en": "Kalam Kudus 1 High School",
+        "phone": "+6261 4520470",
+        "religion": "christian",
+        "website": "https://www.kalamkudusmedan.sch.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6668551,
+          3.5950809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1026671819",
+      "properties": {
+        "@id": "way/1026671819",
+        "addr:city": "Medan",
+        "addr:housenumber": "109",
+        "addr:postcode": "20112",
+        "addr:street": "Jalan S. Parman",
+        "amenity": "school",
+        "email": "smp_stosamdn@yahoo.co.id",
+        "name": "SMP Swasta Santo Thomas 1 Medan",
+        "phone": "+62 61 4528965",
+        "religion": "christian",
+        "website": "https://smpsantothomas1medan.sch.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6688012,
+          3.5890135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1026904057",
+      "properties": {
+        "@id": "way/1026904057",
+        "amenity": "school",
+        "name": "SD Swasta Pertiwi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6708791,
+          3.623382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1026908973",
+      "properties": {
+        "@id": "way/1026908973",
+        "addr:city": "Medan",
+        "addr:housenumber": "6",
+        "addr:street": "Jalan Deli Indah IV",
+        "amenity": "school",
+        "name": "Yayasan Perguruan Sutomo 2",
+        "name:etymology:wikidata": "Q3181117",
+        "name:etymology:wikipedia": "id:Sutomo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6651648,
+          3.6301567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1026977105",
+      "properties": {
+        "@id": "way/1026977105",
+        "amenity": "school",
+        "name": "SMP Negeri 11 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6712681,
+          3.6247441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1027026945",
+      "properties": {
+        "@id": "way/1027026945",
+        "addr:city": "Medan",
+        "addr:housenumber": "96",
+        "addr:street": "Jalan M.H. Thamrin",
+        "amenity": "school",
+        "name": "Perguruan Kristen Methodist 2 Medan",
+        "religion": "christian",
+        "website": "http://methodist2mdn.sch.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.689837,
+          3.5890745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1027348562",
+      "properties": {
+        "@id": "way/1027348562",
+        "addr:city": "Medan",
+        "addr:housenumber": "166A",
+        "addr:street": "Jalan K.L. Yos Sudarso",
+        "amenity": "school",
+        "email": "methodist8medan@gmail.com",
+        "grades": "0-12",
+        "name": "Pendidikan Kristen Methodist 8 Medan",
+        "phone": "+62 61 6616356",
+        "religion": "christian",
+        "website": "https://methodist8.sch.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6730056,
+          3.6120747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1029504979",
+      "properties": {
+        "@id": "way/1029504979",
+        "amenity": "school",
+        "name": "Sekolah Dasar Negeri 060820 & 064030",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.693507,
+          3.5632842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1032452198",
+      "properties": {
+        "@id": "way/1032452198",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SMAN 7 Medan",
+        "school": "high_school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6787969,
+          3.6011199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1033458382",
+      "properties": {
+        "@id": "way/1033458382",
+        "addr:city": "Medan",
+        "addr:housenumber": "20",
+        "addr:street": "Jalan Gajah Mada",
+        "amenity": "school",
+        "email": "raksana.info@gmail.com",
+        "grades": "7-12",
+        "name": "Yayasan Perguruan Raksana",
+        "operator": "Yayasan Perguruan Raksana",
+        "phone": "+62 61 452 4356",
+        "website": "https://raksana.sch.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6633571,
+          3.5850484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1040541158",
+      "properties": {
+        "@id": "way/1040541158",
+        "amenity": "school",
+        "name": "SMP Negeri 45 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6866385,
+          3.6944423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1040550840",
+      "properties": {
+        "@id": "way/1040550840",
+        "amenity": "school",
+        "name": "SMA Swasta Hangtuah",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6888216,
+          3.7827652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1040556927",
+      "properties": {
+        "@id": "way/1040556927",
+        "amenity": "school",
+        "education": "school",
+        "name": "SMP Negeri 25 Medan",
+        "school:type_idn": "smp",
+        "wikidata": "Q123773131",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6873747,
+          3.6789866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1040760659",
+      "properties": {
+        "@id": "way/1040760659",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 060799",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6910591,
+          3.6950375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1040763492",
+      "properties": {
+        "@id": "way/1040763492",
+        "amenity": "school",
+        "name": "SMK Swasta Hangtuah",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6657709,
+          3.677157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1040763494",
+      "properties": {
+        "@id": "way/1040763494",
+        "amenity": "school",
+        "name": "SMP Swasta Wahidin Sudirohusodo",
+        "name:etymology:wikidata": "Q12523858",
+        "name:etymology:wikipedia": "id:Wahidin Soedirohoesodo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6803111,
+          3.7213879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1040763495",
+      "properties": {
+        "@id": "way/1040763495",
+        "amenity": "school",
+        "name": "SMP Negeri 5 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6803528,
+          3.714845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1040763496",
+      "properties": {
+        "@id": "way/1040763496",
+        "amenity": "school",
+        "name": "SMA Negeri 9 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6889082,
+          3.7220462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1040763497",
+      "properties": {
+        "@id": "way/1040763497",
+        "amenity": "school",
+        "education": "school",
+        "name": "SMA Negeri 19 Medan",
+        "school:type_idn": "sma",
+        "wikidata": "Q12510243",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6780402,
+          3.732425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1041989469",
+      "properties": {
+        "@id": "way/1041989469",
+        "amenity": "school",
+        "name": "SMA Swasta Wahidin Sudirohusodo",
+        "name:etymology:wikidata": "Q12523858",
+        "name:etymology:wikipedia": "id:Wahidin Soedirohoesodo",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6848561,
+          3.7198053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1041991357",
+      "properties": {
+        "@id": "way/1041991357",
+        "amenity": "school",
+        "name": "MAN 4 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6901062,
+          3.6925753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1041991358",
+      "properties": {
+        "@id": "way/1041991358",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 068475",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6905447,
+          3.6921801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1041991359",
+      "properties": {
+        "@id": "way/1041991359",
+        "amenity": "school",
+        "name": "Yayasan Pendidikan Harvard SD - SMP - SMA - SMK",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6912681,
+          3.6925522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1041991362",
+      "properties": {
+        "@id": "way/1041991362",
+        "amenity": "school",
+        "name": "Sekolah Menengah Pertama Al - Washliyah - 30",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6903994,
+          3.6855829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1042977177",
+      "properties": {
+        "@id": "way/1042977177",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6669406,
+          3.6151275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1044413640",
+      "properties": {
+        "@id": "way/1044413640",
+        "amenity": "school",
+        "name": "Yayasan Pendidikan Islam Ar Ridha",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6626437,
+          3.6882807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1044417485",
+      "properties": {
+        "@id": "way/1044417485",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6579933,
+          3.6890673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1054146788",
+      "properties": {
+        "@id": "way/1054146788",
+        "amenity": "school",
+        "name": "SD Swasta Hangtuah",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6875418,
+          3.7837157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1054990057",
+      "properties": {
+        "@id": "way/1054990057",
+        "amenity": "school",
+        "name": "Sekolah Swasta Darussalam SD-SMP",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6907734,
+          3.6869295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1054994360",
+      "properties": {
+        "@id": "way/1054994360",
+        "amenity": "school",
+        "name": "Sekolah Muhammadiyah TK-SD-SMP-SMK",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6830502,
+          3.7684229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1211774858",
+      "properties": {
+        "@id": "way/1211774858",
+        "amenity": "school",
+        "check_date": "2023-09-29",
+        "name": "Hangtuah-1 Belawan Middle School",
+        "operator": "Hang Tuah Foundation",
+        "operator:type": "private",
+        "religion": "muslim",
+        "website": "https://www.smashangtuahbelawan.sch.id/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6904623,
+          3.7844574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1257058768",
+      "properties": {
+        "@id": "way/1257058768",
+        "amenity": "school",
+        "name": "SMA Negeri 1 Medan",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.66967,
+          3.5813828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1454910249",
+      "properties": {
+        "@id": "way/1454910249",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067777",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6719375,
+          3.7302001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455090761",
+      "properties": {
+        "@id": "way/1455090761",
+        "amenity": "school",
+        "education": "school",
+        "name": "SMP Negeri 39 Medan",
+        "school:type_idn": "smp",
+        "wikidata": "Q123773168",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.67321,
+          3.7383175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455347826",
+      "properties": {
+        "@id": "way/1455347826",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 060949",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6765119,
+          3.728623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455383799",
+      "properties": {
+        "@id": "way/1455383799",
+        "addr:street": "Jalan Syahbuddin Yatim",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 060956",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6751853,
+          3.7366166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455420550",
+      "properties": {
+        "@id": "way/1455420550",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 066430",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6654028,
+          3.720739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455500804",
+      "properties": {
+        "@id": "way/1455500804",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 068426",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6940103,
+          3.7517916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455695601",
+      "properties": {
+        "@id": "way/1455695601",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 065002",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6926753,
+          3.7252674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455701764",
+      "properties": {
+        "@id": "way/1455701764",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067265",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6919944,
+          3.7244482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455706842",
+      "properties": {
+        "@id": "way/1455706842",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 066657",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6856027,
+          3.7007024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455725495",
+      "properties": {
+        "@id": "way/1455725495",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 068474",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6867892,
+          3.6987584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455767185",
+      "properties": {
+        "@id": "way/1455767185",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 060953",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6767641,
+          3.6903387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455904592",
+      "properties": {
+        "@id": "way/1455904592",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 060955",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6602896,
+          3.7117275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455908674",
+      "properties": {
+        "@id": "way/1455908674",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067262",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6568722,
+          3.7181338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455917833",
+      "properties": {
+        "@id": "way/1455917833",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067773",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6510605,
+          3.7143792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455923359",
+      "properties": {
+        "@id": "way/1455923359",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 064006",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6570995,
+          3.6972293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455930330",
+      "properties": {
+        "@id": "way/1455930330",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 064009",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6595985,
+          3.7100741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455936642",
+      "properties": {
+        "@id": "way/1455936642",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 064998",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6619741,
+          3.6915532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455953484",
+      "properties": {
+        "@id": "way/1455953484",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 064999",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6627511,
+          3.7045251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455963763",
+      "properties": {
+        "@id": "way/1455963763",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 066040",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6481711,
+          3.698838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455970064",
+      "properties": {
+        "@id": "way/1455970064",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067260",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6717752,
+          3.7082326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456025639",
+      "properties": {
+        "@id": "way/1456025639",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067261",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6557999,
+          3.7069175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456173763",
+      "properties": {
+        "@id": "way/1456173763",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 066435",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6529248,
+          3.6875845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456176433",
+      "properties": {
+        "@id": "way/1456176433",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067248",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6565662,
+          3.6813694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456189871",
+      "properties": {
+        "@id": "way/1456189871",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067249",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6519435,
+          3.6801192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456195610",
+      "properties": {
+        "@id": "way/1456195610",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067256",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6479608,
+          3.6839891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456264407",
+      "properties": {
+        "@id": "way/1456264407",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 064996",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6237881,
+          3.7085389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456413526",
+      "properties": {
+        "@id": "way/1456413526",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 065000",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6447558,
+          3.7077725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456434312",
+      "properties": {
+        "@id": "way/1456434312",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 066658",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6418342,
+          3.697807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456434313",
+      "properties": {
+        "@id": "way/1456434313",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 065004",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6418393,
+          3.698365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1457088215",
+      "properties": {
+        "@id": "way/1457088215",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067263",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6344812,
+          3.7083838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1458698606",
+      "properties": {
+        "@id": "way/1458698606",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 064005",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6986806,
+          3.6887403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1458934118",
+      "properties": {
+        "@id": "way/1458934118",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067267",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6976992,
+          3.693436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1458945976",
+      "properties": {
+        "@id": "way/1458945976",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067692",
+        "school:type_idn": "sd",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6941451,
+          3.6851057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1459999116",
+      "properties": {
+        "@id": "way/1459999116",
+        "amenity": "school",
+        "education": "school",
+        "name": "SMP Negeri 20 Medan",
+        "school:type_idn": "smp",
+        "wikidata": "Q123773145",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6415636,
+          3.7105271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1460004798",
+      "properties": {
+        "@id": "way/1460004798",
+        "amenity": "school",
+        "education": "school",
+        "name": "SMP Negeri 32 Medan",
+        "school:type_idn": "smp",
+        "wikidata": "Q123773139",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6449017,
+          3.6957876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1460051194",
+      "properties": {
+        "@id": "way/1460051194",
+        "amenity": "school",
+        "education": "school",
+        "name": "SMP Negeri 38 Medan",
+        "school:type_idn": "smp",
+        "wikidata": "Q123773167",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6365773,
+          3.6926192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2725909551",
+      "properties": {
+        "@id": "node/2725909551",
+        "amenity": "school",
+        "name": "SMAN 5 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6988787,
+          3.5654049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2725909552",
+      "properties": {
+        "@id": "node/2725909552",
+        "amenity": "school",
+        "name": "SMAN 5 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6984122,
+          3.5653222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2725910280",
+      "properties": {
+        "@id": "node/2725910280",
+        "amenity": "school",
+        "name": "SMPN 3 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7002248,
+          3.5651884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2725913942",
+      "properties": {
+        "@id": "node/2725913942",
+        "amenity": "school",
+        "name": "Stt Harapan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6948849,
+          3.56819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2921498408",
+      "properties": {
+        "@id": "node/2921498408",
+        "access:roof": "no",
+        "amenity": "school",
+        "building:levels": "3",
+        "building:roof": "tin",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "capacity:persons": ">500",
+        "name": "SMA UISU",
+        "type:id": "SMA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6944542,
+          3.561973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3908448628",
+      "properties": {
+        "@id": "node/3908448628",
+        "amenity": "school",
+        "name": "Perguruan Kristen Budi Murni 3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6861494,
+          3.5869425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3912831276",
+      "properties": {
+        "@id": "node/3912831276",
+        "amenity": "school",
+        "name": "Anugerah Bangsa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6617234,
+          3.6919834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4283487789",
+      "properties": {
+        "@id": "node/4283487789",
+        "amenity": "school",
+        "name": "SD St. Antonius II",
+        "wikidata": "Q130214995"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6636747,
+          3.5807987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4283487790",
+      "properties": {
+        "@id": "node/4283487790",
+        "amenity": "school",
+        "name": "SD & SMP St. Yoseph Pemuda Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6814312,
+          3.5840233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4328838392",
+      "properties": {
+        "@id": "node/4328838392",
+        "amenity": "school",
+        "name": "SMA Negeri 8 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6980425,
+          3.5890561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4330501017",
+      "properties": {
+        "@id": "node/4330501017",
+        "addr:street": "jl.pintu air",
+        "amenity": "school",
+        "name": "asrama al azhar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6539767,
+          3.5276114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4346994889",
+      "properties": {
+        "@id": "node/4346994889",
+        "amenity": "school",
+        "name": "STIKES Widya Husada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7076682,
+          3.620401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4349989881",
+      "properties": {
+        "@id": "node/4349989881",
+        "amenity": "school",
+        "name": "Edu Smart"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7096198,
+          3.5946214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4351102226",
+      "properties": {
+        "@id": "node/4351102226",
+        "amenity": "school",
+        "name": "Yayasan Perguruan Budisatrya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7219501,
+          3.5972481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4364796000",
+      "properties": {
+        "@id": "node/4364796000",
+        "amenity": "school",
+        "name": "Bimbingan Belajar Medica"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7011255,
+          3.5988552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4364990316",
+      "properties": {
+        "@id": "node/4364990316",
+        "amenity": "school",
+        "name": "Inten"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6720112,
+          3.6149692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4364990329",
+      "properties": {
+        "@id": "node/4364990329",
+        "amenity": "school",
+        "name": "Perguruan Nasional Yos Sudarso"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.669276,
+          3.6248085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4364990334",
+      "properties": {
+        "@id": "node/4364990334",
+        "amenity": "school",
+        "name": "STOK Binaguna"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6719519,
+          3.6430223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4547857385",
+      "properties": {
+        "@id": "node/4547857385",
+        "amenity": "school",
+        "name": "SMP,SMA,SMK Prayatna Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7375723,
+          3.597014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4548009824",
+      "properties": {
+        "@id": "node/4548009824",
+        "amenity": "school",
+        "name": "SD Negeri 064974"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7311234,
+          3.5954053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4548036099",
+      "properties": {
+        "@id": "node/4548036099",
+        "amenity": "school",
+        "name": "SMP Negeri 12 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6897249,
+          3.5899912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4548041623",
+      "properties": {
+        "@id": "node/4548041623",
+        "amenity": "school",
+        "name": "SMK Negeri 1 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6870306,
+          3.586752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4548046887",
+      "properties": {
+        "@id": "node/4548046887",
+        "amenity": "school",
+        "name": "SMP Negeri 7 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6692556,
+          3.5947106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4992653540",
+      "properties": {
+        "@id": "node/4992653540",
+        "amenity": "school",
+        "name": "IEC"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6800656,
+          3.6277344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5344588423",
+      "properties": {
+        "@id": "node/5344588423",
+        "addr:city": "Medan",
+        "addr:housenumber": "001",
+        "addr:postcode": "20138",
+        "addr:street": "Jl. Bhumi Utama Raya",
+        "amenity": "school",
+        "email": "paudkasihbunda14@gmail.com",
+        "int_name": "Bahasa Indonesia",
+        "name": "PAUD KASIH BUNDA",
+        "name:en": "PAUD KASIH BUNDA",
+        "opening_hours": "Su-Fr 09:00-11:00",
+        "operator": "Mr.Yakub Ginting",
+        "phone": "+62 823-6612-1978",
+        "religion": "multifaith"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.5992028,
+          3.5008647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5627652621",
+      "properties": {
+        "@id": "node/5627652621",
+        "addr:housenumber": "12C",
+        "addr:postcode": "20217",
+        "addr:street": "Jl. STM",
+        "amenity": "school",
+        "name": "SMP NEGERI 36"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6906359,
+          3.5495616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5705926423",
+      "properties": {
+        "@id": "node/5705926423",
+        "amenity": "school",
+        "name": "SMK Bahari Hang Tuah"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6820772,
+          3.7862397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5809773353",
+      "properties": {
+        "@id": "node/5809773353",
+        "addr:housenumber": "228",
+        "addr:street": "Jalan Teratai Raya",
+        "amenity": "school",
+        "email": "paud.teratai228@gmail.com",
+        "int_name": "PAUD TERATAI HELVETIA",
+        "name": "Teratai Early Childhood Education Helvetia",
+        "opening_hours": "Mo-Fr 00:00-24:00; Sa-Su 08:00-11:00",
+        "operator": "Rusleli Sianipar",
+        "phone": "+62 812-6456-8500",
+        "website": "http://www.paudterataihelvetia.weebly.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6351897,
+          3.613349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6103138983",
+      "properties": {
+        "@id": "node/6103138983",
+        "amenity": "school",
+        "name": "SMK Negeri 11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6815949,
+          3.5988705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6332412035",
+      "properties": {
+        "@id": "node/6332412035",
+        "amenity": "school",
+        "name": "SMP Negeri 30 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6149996,
+          3.5537491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6332412039",
+      "properties": {
+        "@id": "node/6332412039",
+        "amenity": "school",
+        "name": "Raudhatul Athfal Al-Fityan Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6153288,
+          3.5527377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6332412040",
+      "properties": {
+        "@id": "node/6332412040",
+        "amenity": "school",
+        "name": "SMA Islam Al-Fityan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6152588,
+          3.5524207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6332412041",
+      "properties": {
+        "@id": "node/6332412041",
+        "amenity": "school",
+        "name": "Sekolah Dasar Islam Terpadu Al-Fityan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6155413,
+          3.5526048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9218625768",
+      "properties": {
+        "@id": "node/9218625768",
+        "amenity": "school",
+        "grades": "7-9",
+        "name": "SMP Swasta Pertiwi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6714021,
+          3.6210653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9220703666",
+      "properties": {
+        "@id": "node/9220703666",
+        "addr:city": "Medan",
+        "addr:housenumber": "7",
+        "addr:postcode": "20232",
+        "addr:street": "Jalan Let.Kol. Martinus Lubis",
+        "amenity": "school",
+        "name": "SMP Sutomo 1 Medan",
+        "operator": "Yayasan Perguruan Sutomo",
+        "operator:type": "private",
+        "website": "https://www.sutomo-mdn.sch.id/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6874179,
+          3.591007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9467717230",
+      "properties": {
+        "@id": "node/9467717230",
+        "amenity": "school",
+        "name": "TK Sutomo 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6650434,
+          3.6307961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9467717231",
+      "properties": {
+        "@id": "node/9467717231",
+        "amenity": "school",
+        "name": "SD-SMP Sutomo 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6650809,
+          3.6306194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9467717232",
+      "properties": {
+        "@id": "node/9467717232",
+        "amenity": "school"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6673447,
+          3.6290936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9467717233",
+      "properties": {
+        "@id": "node/9467717233",
+        "amenity": "school",
+        "name": "SMA Sutomo 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6653277,
+          3.6297361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9776282499",
+      "properties": {
+        "@id": "node/9776282499",
+        "amenity": "school",
+        "name": "SMP Markus Medan",
+        "school:type_idn": "smp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6457789,
+          3.6096308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9776371099",
+      "properties": {
+        "@id": "node/9776371099",
+        "amenity": "school",
+        "name": "Khalsa Scool Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6710976,
+          3.5844061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9778304910",
+      "properties": {
+        "@id": "node/9778304910",
+        "amenity": "school",
+        "name": "UPT SLB E Negeri Pembina Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6606196,
+          3.6214893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9778345609",
+      "properties": {
+        "@id": "node/9778345609",
+        "amenity": "school",
+        "name": "SMP-SMA Jaya Dharma Jaya Medan",
+        "school:type_idn": "smp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6536002,
+          3.6099654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9778402559",
+      "properties": {
+        "@id": "node/9778402559",
+        "amenity": "school",
+        "name": "Yayasan Perguruan SMA Pertiwi",
+        "school:type_idn": "sma"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6709219,
+          3.6237459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9778402578",
+      "properties": {
+        "@id": "node/9778402578",
+        "amenity": "school",
+        "name": "SMP Karya Bhakti",
+        "school:type_idn": "smp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6647072,
+          3.623952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9780654909",
+      "properties": {
+        "@id": "node/9780654909",
+        "amenity": "school",
+        "name": "Sekolah Dasar Muhammadiyah 10",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6974838,
+          3.5609998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9780767332",
+      "properties": {
+        "@id": "node/9780767332",
+        "amenity": "school",
+        "name": "Sekolah Menengah Pertama Parulian",
+        "school:type_idn": "smp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6929804,
+          3.5662829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9780798998",
+      "properties": {
+        "@id": "node/9780798998",
+        "amenity": "school",
+        "name": "yayasan Perguruan harapan mandiri"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6851376,
+          3.541215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9780827928",
+      "properties": {
+        "@id": "node/9780827928",
+        "amenity": "school",
+        "name": "TK SD SMP SMA Wage Rudolf Supratman 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6872619,
+          3.5457821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9780827931",
+      "properties": {
+        "@id": "node/9780827931",
+        "amenity": "school",
+        "name": "British Academy Medan",
+        "office": "educational_institution"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6875489,
+          3.5460739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9781068711",
+      "properties": {
+        "@id": "node/9781068711",
+        "amenity": "school",
+        "name": "SDS Alwashliyah 5",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6839481,
+          3.5339975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9781094221",
+      "properties": {
+        "@id": "node/9781094221",
+        "amenity": "school",
+        "name": "SMP Wage Rudolf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6845838,
+          3.5378994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9781223835",
+      "properties": {
+        "@id": "node/9781223835",
+        "amenity": "school",
+        "name": "UPT SD Negeri 060866",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6811022,
+          3.6223285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9798286978",
+      "properties": {
+        "@id": "node/9798286978",
+        "amenity": "school",
+        "name": "Ganesha Operation Setia Budi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6349779,
+          3.5582247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9800185795",
+      "properties": {
+        "@id": "node/9800185795",
+        "amenity": "school",
+        "name": "Ganesha Opration Karya Wisata"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6628906,
+          3.5377239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9800513845",
+      "properties": {
+        "@id": "node/9800513845",
+        "amenity": "school",
+        "name": "SMP N 9 Kota Medan",
+        "school:type_idn": "smp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6122905,
+          3.5870228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9801839003",
+      "properties": {
+        "@id": "node/9801839003",
+        "amenity": "school",
+        "name": "Steam Education Centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6901132,
+          3.5911014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9801839235",
+      "properties": {
+        "@id": "node/9801839235",
+        "amenity": "school",
+        "name": "Newton Education Group Pandau Hulu I"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6900596,
+          3.590135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9802933477",
+      "properties": {
+        "@id": "node/9802933477",
+        "amenity": "school",
+        "name": "SAPTA KMI Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65434,
+          3.5919624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9803018752",
+      "properties": {
+        "@id": "node/9803018752",
+        "amenity": "school",
+        "name": "SD Sekolah Budi Murni Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6801341,
+          3.5989884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9803031209",
+      "properties": {
+        "@id": "node/9803031209",
+        "amenity": "school",
+        "name": "SMP Budi Murni Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6798251,
+          3.5988815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9803031712",
+      "properties": {
+        "@id": "node/9803031712",
+        "amenity": "school",
+        "name": "SMA Budi Murni Medan",
+        "school": "high_school"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6793433,
+          3.599156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9803203500",
+      "properties": {
+        "@id": "node/9803203500",
+        "amenity": "school",
+        "name": "Bimbel SSC Iskandar Muda 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6610759,
+          3.5748423
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9803330382",
+      "properties": {
+        "@id": "node/9803330382",
+        "amenity": "school",
+        "name": "Bimbel SSC Iskandar Muda 1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6608243,
+          3.577515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9805210503",
+      "properties": {
+        "@id": "node/9805210503",
+        "amenity": "school",
+        "name": "SMA Dharmawangsa Medan",
+        "school": "high_school"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6730677,
+          3.6135497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9805340911",
+      "properties": {
+        "@id": "node/9805340911",
+        "amenity": "school",
+        "name": "SMP Muhammadiyah 7 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6827115,
+          3.6062366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9805340912",
+      "properties": {
+        "@id": "node/9805340912",
+        "amenity": "school",
+        "name": "SD Muhammadiyah 18 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6828534,
+          3.6062556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9805405399",
+      "properties": {
+        "@id": "node/9805405399",
+        "amenity": "school",
+        "name": "SMAN 6 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6919775,
+          3.5813922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9805542679",
+      "properties": {
+        "@id": "node/9805542679",
+        "amenity": "school",
+        "name": "SMA Muhammadiyah 1 Majelis Pendidikan Dasar Dan Menengah Muhammadiyah Kota Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.696868,
+          3.5741118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9805546567",
+      "properties": {
+        "@id": "node/9805546567",
+        "amenity": "school",
+        "name": "SMP Al-Ulum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6949882,
+          3.5752253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9805692600",
+      "properties": {
+        "@id": "node/9805692600",
+        "amenity": "school",
+        "name": "Bimbingan Belajar Eureka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6822782,
+          3.5756136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9805763521",
+      "properties": {
+        "@id": "node/9805763521",
+        "amenity": "school",
+        "name": "Matematika Sakamoto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6814374,
+          3.575183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9806001926",
+      "properties": {
+        "@id": "node/9806001926",
+        "amenity": "school",
+        "name": "Yayasan Perguruan GMI Methodist-9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7044228,
+          3.605638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9807523721",
+      "properties": {
+        "@id": "node/9807523721",
+        "amenity": "school",
+        "name": "SMP Putri Cahaya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.666093,
+          3.5807685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9807547588",
+      "properties": {
+        "@id": "node/9807547588",
+        "amenity": "school",
+        "name": "Brain Academy Ruang Guru Kota Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6675863,
+          3.5810686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9807695018",
+      "properties": {
+        "@id": "node/9807695018",
+        "amenity": "school",
+        "name": "SMP Swasta Katolik Trisakti I Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7000669,
+          3.5683859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9807695623",
+      "properties": {
+        "@id": "node/9807695623",
+        "amenity": "school",
+        "name": "SD Swasta ST Antonius - 5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6999846,
+          3.5683842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9807712534",
+      "properties": {
+        "@id": "node/9807712534",
+        "amenity": "school",
+        "name": "Prosus Inten Juanda Baru"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6886415,
+          3.5722179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9849310755",
+      "properties": {
+        "@id": "node/9849310755",
+        "amenity": "school",
+        "name": "SMA Unggulan Swasta Al-Manar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6738125,
+          3.5354448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9849316722",
+      "properties": {
+        "@id": "node/9849316722",
+        "amenity": "school",
+        "building": "yes",
+        "name": "SD-SMP-SMA-SMK Advent Air Bersih Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7042016,
+          3.5592344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9849373423",
+      "properties": {
+        "@id": "node/9849373423",
+        "amenity": "school",
+        "name": "Triseta Education"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6718086,
+          3.5413021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9849836226",
+      "properties": {
+        "@id": "node/9849836226",
+        "amenity": "school",
+        "name": "Sekolah Kenanga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6494948,
+          3.5535724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9850459210",
+      "properties": {
+        "@id": "node/9850459210",
+        "amenity": "school",
+        "name": "Yayasan Perguruan Laksamana Martadinata"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.667762,
+          3.6277948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10983242408",
+      "properties": {
+        "@id": "node/10983242408",
+        "amenity": "school",
+        "name": "Yayasan perguruan sultan iskandar muda"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.612442,
+          3.5741899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10991767448",
+      "properties": {
+        "@id": "node/10991767448",
+        "amenity": "school",
+        "name": "SMA Harapan 1 Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6783139,
+          3.5760401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11281159469",
+      "properties": {
+        "@id": "node/11281159469",
+        "addr:housenumber": "91-97",
+        "addr:street": "Jalan Padang Golf",
+        "amenity": "school",
+        "name": "Batari School CBD2",
+        "operator": "Batari School",
+        "phone": "+626180506257",
+        "website": "https://batari.sch.id"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6784229,
+          3.5568295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11281159569",
+      "properties": {
+        "@id": "node/11281159569",
+        "addr:housenumber": "60",
+        "addr:street": "Jalan Padang Golf",
+        "amenity": "school",
+        "name": "Batari School CBD1",
+        "phone": "+626180506257",
+        "website": "https://batari.sch.id"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6783115,
+          3.5578521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12409378690",
+      "properties": {
+        "@id": "node/12409378690",
+        "addr:housenumber": "26",
+        "addr:postcode": "20119",
+        "addr:street": "Jalan Darussalam",
+        "amenity": "school",
+        "check_date": "2026-08-01",
+        "name": "Yayasan Pendidikan Islam Miftahussalam Medan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6530019,
+          3.5871128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12417917356",
+      "properties": {
+        "@id": "node/12417917356",
+        "amenity": "school"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6086373,
+          3.5922546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13345244104",
+      "properties": {
+        "@id": "node/13345244104",
+        "amenity": "school",
+        "name": "SD Negeri 060950"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6779869,
+          3.727101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13345244105",
+      "properties": {
+        "@id": "node/13345244105",
+        "amenity": "school",
+        "name": "SD Negeri 060948"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6777602,
+          3.727451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13347820264",
+      "properties": {
+        "@id": "node/13347820264",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 068292",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6803821,
+          3.7224284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13347820265",
+      "properties": {
+        "@id": "node/13347820265",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 060951",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6800763,
+          3.7222986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13347820266",
+      "properties": {
+        "@id": "node/13347820266",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 060952",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6800582,
+          3.7225114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13347965166",
+      "properties": {
+        "@id": "node/13347965166",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 065003",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6787044,
+          3.7423645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13347965167",
+      "properties": {
+        "@id": "node/13347965167",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 065002",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6783376,
+          3.7420379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13355541759",
+      "properties": {
+        "@id": "node/13355541759",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 060954",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6421847,
+          3.7104956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13355541760",
+      "properties": {
+        "@id": "node/13355541760",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 064007",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6420352,
+          3.7109841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13380375166",
+      "properties": {
+        "@id": "node/13380375166",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067269",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6913456,
+          3.6805816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13380375167",
+      "properties": {
+        "@id": "node/13380375167",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Negeri 067268",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.691358,
+          3.6808964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13602982181",
+      "properties": {
+        "@id": "node/13602982181",
+        "amenity": "school",
+        "education": "school",
+        "name": "TK Dr. Wahidin Sudirohusodo",
+        "school:type_idn": "tk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6619432,
+          3.7115167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13602982184",
+      "properties": {
+        "@id": "node/13602982184",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Dr. Wahidin Sudirohusodo",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6613578,
+          3.7113648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13612208531",
+      "properties": {
+        "@id": "node/13612208531",
+        "amenity": "school",
+        "education": "school",
+        "name": "SMK Harapan Mekar 2",
+        "school:type_idn": "smk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.65897,
+          3.702708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13612208535",
+      "properties": {
+        "@id": "node/13612208535",
+        "amenity": "school",
+        "education": "school",
+        "name": "SMA Harapan Mekar",
+        "school:type_idn": "sma"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6590599,
+          3.7029764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13612208536",
+      "properties": {
+        "@id": "node/13612208536",
+        "amenity": "school",
+        "education": "school",
+        "name": "SMK Harapan Mekar 1",
+        "school:type_idn": "smk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6587983,
+          3.7027469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13612208537",
+      "properties": {
+        "@id": "node/13612208537",
+        "amenity": "school",
+        "education": "school",
+        "name": "SMP Harapan Mekar",
+        "school:type_idn": "smp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6587601,
+          3.7031691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13680962458",
+      "properties": {
+        "@id": "node/13680962458",
+        "amenity": "school",
+        "education": "school",
+        "name": "TK Swasta Santo Michael"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6801584,
+          3.7187259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13680962459",
+      "properties": {
+        "@id": "node/13680962459",
+        "amenity": "school",
+        "education": "school",
+        "name": "SD Swasta Santo Michael",
+        "school:type_idn": "sd"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6801558,
+          3.718705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14063125401",
+      "properties": {
+        "@id": "node/14063125401",
+        "addr:housenumber": "45A",
+        "addr:postcode": "2117",
+        "addr:street": "Jalan Setia Baru",
+        "amenity": "school",
+        "check_date": "2026-07-31",
+        "education": "school",
+        "name": "SD Santo Thomas 4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.660968,
+          3.6034481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14067455201",
+      "properties": {
+        "@id": "node/14067455201",
+        "addr:city": "Kota Medan",
+        "addr:district": "Medan Area",
+        "addr:postcode": "20215",
+        "addr:province": "Sumatera Utara",
+        "addr:street": "Jalan Puri",
+        "addr:subdistrict": "Kotamatsum II",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "SD Swasta Al Ulum",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.697108,
+          3.577794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14067456713",
+      "properties": {
+        "@id": "node/14067456713",
+        "addr:city": "Kota Medan",
+        "addr:district": "Medan Kota",
+        "addr:postcode": "20217",
+        "addr:province": "Sumatera Utara",
+        "addr:street": "Jalan Halat",
+        "addr:subdistrict": "Pasar Merah Barat",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "SDN 060809",
+        "official_name": "UPTD Sekolah Dasar Negeri 060809",
+        "operator:type": "public",
+        "school:type": "elementary"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.69289,
+          3.572124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14067456714",
+      "properties": {
+        "@id": "node/14067456714",
+        "addr:city": "Kota Medan",
+        "addr:district": "Medan Kota",
+        "addr:postcode": "20217",
+        "addr:province": "Sumatera Utara",
+        "addr:street": "Jalan Halat",
+        "addr:subdistrict": "Pasar Merah Barat",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "SDN 060810",
+        "official_name": "UPTD Sekolah Dasar Negeri 060810",
+        "operator:type": "public",
+        "school:type": "elementary"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6930059,
+          3.5722173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14067456715",
+      "properties": {
+        "@id": "node/14067456715",
+        "addr:city": "Kota Medan",
+        "addr:district": "Medan Kota",
+        "addr:postcode": "20217",
+        "addr:province": "Sumatera Utara",
+        "addr:street": "Jalan Halat",
+        "addr:subdistrict": "Pasar Merah Barat",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "SDN 060815",
+        "official_name": "UPTD Sekolah Dasar Negeri 060815",
+        "operator:type": "public",
+        "school:type": "elementary"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6925861,
+          3.5721342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14067456716",
+      "properties": {
+        "@id": "node/14067456716",
+        "addr:city": "Kota Medan",
+        "addr:district": "Medan Kota",
+        "addr:postcode": "20217",
+        "addr:province": "Sumatera Utara",
+        "addr:street": "Jalan Halat",
+        "addr:subdistrict": "Pasar Merah Barat",
+        "amenity": "school",
+        "isced:level": "1",
+        "name": "SDN 060807",
+        "official_name": "UPTD Sekolah Dasar Negeri 060807",
+        "operator:type": "public",
+        "school:type": "elementary"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6931583,
+          3.5721179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14067456717",
+      "properties": {
+        "@id": "node/14067456717",
+        "addr:city": "Kota Medan",
+        "addr:district": "Medan Kota",
+        "addr:postcode": "20217",
+        "addr:province": "Sumatera Utara",
+        "addr:street": "Jalan Halat",
+        "addr:subdistrict": "Pasar Merah Barat",
+        "amenity": "school",
+        "grades": "1-6",
+        "isced:level": "1",
+        "name": "SDN 067090",
+        "official_name": "UPTD Sekolah Dasar Negeri 067090",
+        "operator:type": "public",
+        "religion": "muslim",
+        "school:type": "elementary"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6927203,
+          3.5722163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14089934102",
+      "properties": {
+        "@id": "node/14089934102",
+        "addr:city": "Kota Medan",
+        "addr:district": "Medan Tuntungan",
+        "addr:postcode": "20135",
+        "addr:province": "Sumatera Utara",
+        "addr:subdistrict": "Simpang Selayang",
+        "amenity": "school",
+        "grades": "1-12",
+        "isced:level": "1;2;3",
+        "name": "Siti Hajar Islamic Full Day School",
+        "operator:type": "private",
+        "religion": "muslim"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.624005,
+          3.526735
+        ]
+      }
+    }
+  ]
+}

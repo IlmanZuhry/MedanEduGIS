@@ -1,0 +1,49 @@
+{
+  "completeness": {
+    "total_sekolah": 385,
+    "nama_sekolah_pct": 95.06,
+    "keunikan_sekolah_pct": 100.0,
+    "total_kelurahan": 151,
+    "nama_kelurahan_pct": 100.0,
+    "kodepos_kelurahan_pct": 98.68,
+    "topology_errors": 0
+  },
+  "position_accuracy": {
+    "n_samples": 50,
+    "mean_dx": 0.236,
+    "mean_dy": -0.241,
+    "rmse_x": 1.235,
+    "rmse_y": 1.255,
+    "rmse_2d": 1.761,
+    "ce90": 2.673,
+    "tolerance_m": 5.0
+  },
+  "classification_accuracy": {
+    "classes": [
+      "Kurang",
+      "Sedang",
+      "Tinggi"
+    ],
+    "matrix": [
+      [
+        41,
+        2,
+        2
+      ],
+      [
+        3,
+        58,
+        2
+      ],
+      [
+        1,
+        5,
+        37
+      ]
+    ],
+    "total_polygons": 151,
+    "overall_accuracy_pct": 90.07,
+    "pe": 0.3457,
+    "kappa": 0.8482
+  }
+}

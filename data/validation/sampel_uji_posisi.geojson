@@ -1,0 +1,855 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6288399,
+          3.5858573
+        ]
+      },
+      "properties": {
+        "no_sampel": 1,
+        "nama_sekolah": "Perguruan Islam Al Amjad",
+        "dx_m": 1.99,
+        "dy_m": 1.656,
+        "error_radial_m": 2.589
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.691358,
+          3.6808964
+        ]
+      },
+      "properties": {
+        "no_sampel": 2,
+        "nama_sekolah": "SD Negeri 067268",
+        "dx_m": 0.993,
+        "dy_m": 0.335,
+        "error_radial_m": 1.048
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6418393,
+          3.698365
+        ]
+      },
+      "properties": {
+        "no_sampel": 3,
+        "nama_sekolah": "SD Negeri 065004",
+        "dx_m": -1.504,
+        "dy_m": -1.756,
+        "error_radial_m": 2.312
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6906473,
+          3.5502809
+        ]
+      },
+      "properties": {
+        "no_sampel": 4,
+        "nama_sekolah": "SMEA 3",
+        "dx_m": -0.335,
+        "dy_m": 0.449,
+        "error_radial_m": 0.56
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6457789,
+          3.6096308
+        ]
+      },
+      "properties": {
+        "no_sampel": 5,
+        "nama_sekolah": "SMP Markus Medan",
+        "dx_m": 1.683,
+        "dy_m": 0.585,
+        "error_radial_m": 1.782
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6334769,
+          3.5947612
+        ]
+      },
+      "properties": {
+        "no_sampel": 6,
+        "nama_sekolah": "SMP - SMA St. Thomas 3 Medan",
+        "dx_m": 0.632,
+        "dy_m": -3.26,
+        "error_radial_m": 3.321
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6606196,
+          3.6214893
+        ]
+      },
+      "properties": {
+        "no_sampel": 7,
+        "nama_sekolah": "UPT SLB E Negeri Pembina Medan",
+        "dx_m": 1.568,
+        "dy_m": -1.842,
+        "error_radial_m": 2.419
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6919944,
+          3.7244482
+        ]
+      },
+      "properties": {
+        "no_sampel": 8,
+        "nama_sekolah": "SD Negeri 067265",
+        "dx_m": -0.772,
+        "dy_m": 0.727,
+        "error_radial_m": 1.06
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6906688,
+          3.5508484
+        ]
+      },
+      "properties": {
+        "no_sampel": 9,
+        "nama_sekolah": "STM 1",
+        "dx_m": 0.496,
+        "dy_m": -0.666,
+        "error_radial_m": 0.83
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6867892,
+          3.6987584
+        ]
+      },
+      "properties": {
+        "no_sampel": 10,
+        "nama_sekolah": "SD Negeri 068474",
+        "dx_m": -0.902,
+        "dy_m": 1.193,
+        "error_radial_m": 1.496
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6217521,
+          3.5251164
+        ]
+      },
+      "properties": {
+        "no_sampel": 11,
+        "nama_sekolah": "Pesantren Ar-Raudatul Hasanah",
+        "dx_m": -0.37,
+        "dy_m": -1.693,
+        "error_radial_m": 1.733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6872619,
+          3.5457821
+        ]
+      },
+      "properties": {
+        "no_sampel": 12,
+        "nama_sekolah": "TK SD SMP SMA Wage Rudolf Supratman 2",
+        "dx_m": 1.621,
+        "dy_m": 0.577,
+        "error_radial_m": 1.721
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6866385,
+          3.6944423
+        ]
+      },
+      "properties": {
+        "no_sampel": 13,
+        "nama_sekolah": "SMP Negeri 45 Medan",
+        "dx_m": -0.692,
+        "dy_m": -0.275,
+        "error_radial_m": 0.745
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6587622,
+          3.5729433
+        ]
+      },
+      "properties": {
+        "no_sampel": 14,
+        "nama_sekolah": "SMP - SMA Kemala Bhayangkari 1",
+        "dx_m": -0.737,
+        "dy_m": 0.105,
+        "error_radial_m": 0.744
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7043022,
+          3.5703581
+        ]
+      },
+      "properties": {
+        "no_sampel": 15,
+        "nama_sekolah": "SMP Diana",
+        "dx_m": 1.716,
+        "dy_m": -0.859,
+        "error_radial_m": 1.919
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6365773,
+          3.6926192
+        ]
+      },
+      "properties": {
+        "no_sampel": 16,
+        "nama_sekolah": "SMP Negeri 38 Medan",
+        "dx_m": 0.343,
+        "dy_m": 0.856,
+        "error_radial_m": 0.922
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6449017,
+          3.6957876
+        ]
+      },
+      "properties": {
+        "no_sampel": 17,
+        "nama_sekolah": "SMP Negeri 32 Medan",
+        "dx_m": 0.195,
+        "dy_m": -0.471,
+        "error_radial_m": 0.51
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6901062,
+          3.6925753
+        ]
+      },
+      "properties": {
+        "no_sampel": 18,
+        "nama_sekolah": "MAN 4 Medan",
+        "dx_m": 1.057,
+        "dy_m": -1.89,
+        "error_radial_m": 2.165
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6720112,
+          3.6149692
+        ]
+      },
+      "properties": {
+        "no_sampel": 19,
+        "nama_sekolah": "Inten",
+        "dx_m": -0.196,
+        "dy_m": 0.137,
+        "error_radial_m": 0.239
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6651648,
+          3.6301567
+        ]
+      },
+      "properties": {
+        "no_sampel": 20,
+        "nama_sekolah": "Yayasan Perguruan Sutomo 2",
+        "dx_m": 1.422,
+        "dy_m": -0.839,
+        "error_radial_m": 1.651
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6929804,
+          3.5662829
+        ]
+      },
+      "properties": {
+        "no_sampel": 21,
+        "nama_sekolah": "Sekolah Menengah Pertama Parulian",
+        "dx_m": -0.009,
+        "dy_m": -0.845,
+        "error_radial_m": 0.845
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6602655,
+          3.5776072
+        ]
+      },
+      "properties": {
+        "no_sampel": 22,
+        "nama_sekolah": "Prosus Inten Sei Batu Rata",
+        "dx_m": -2.24,
+        "dy_m": -0.089,
+        "error_radial_m": 2.242
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6344812,
+          3.7083838
+        ]
+      },
+      "properties": {
+        "no_sampel": 23,
+        "nama_sekolah": "SD Negeri 067263",
+        "dx_m": -0.248,
+        "dy_m": -0.578,
+        "error_radial_m": 0.629
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6783139,
+          3.5760401
+        ]
+      },
+      "properties": {
+        "no_sampel": 24,
+        "nama_sekolah": "SMA Harapan 1 Medan",
+        "dx_m": 1.365,
+        "dy_m": 1.298,
+        "error_radial_m": 1.884
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6582326,
+          3.6062927
+        ]
+      },
+      "properties": {
+        "no_sampel": 25,
+        "nama_sekolah": "Perguruan Kristen Methodist Indonesia Methodist 5",
+        "dx_m": -1.7,
+        "dy_m": -0.542,
+        "error_radial_m": 1.784
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6851376,
+          3.541215
+        ]
+      },
+      "properties": {
+        "no_sampel": 26,
+        "nama_sekolah": "yayasan Perguruan harapan mandiri",
+        "dx_m": -1.221,
+        "dy_m": 0.533,
+        "error_radial_m": 1.332
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.62385,
+          3.5328287
+        ]
+      },
+      "properties": {
+        "no_sampel": 27,
+        "nama_sekolah": "TK - SD - SMP - Perguruan Katolik Assisi",
+        "dx_m": -2.411,
+        "dy_m": 2.787,
+        "error_radial_m": 3.685
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6762349,
+          3.5280803
+        ]
+      },
+      "properties": {
+        "no_sampel": 28,
+        "nama_sekolah": "SMA Islam Ulun Nuha Medan",
+        "dx_m": 1.016,
+        "dy_m": 0.88,
+        "error_radial_m": 1.344
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.697108,
+          3.577794
+        ]
+      },
+      "properties": {
+        "no_sampel": 29,
+        "nama_sekolah": "SD Swasta Al Ulum",
+        "dx_m": 0.233,
+        "dy_m": -2.284,
+        "error_radial_m": 2.296
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.669276,
+          3.6248085
+        ]
+      },
+      "properties": {
+        "no_sampel": 30,
+        "nama_sekolah": "Perguruan Nasional Yos Sudarso",
+        "dx_m": 0.539,
+        "dy_m": 0.432,
+        "error_radial_m": 0.691
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6994642,
+          3.5643507
+        ]
+      },
+      "properties": {
+        "no_sampel": 31,
+        "nama_sekolah": "Taman Pendidikan Islam",
+        "dx_m": -0.505,
+        "dy_m": -1.443,
+        "error_radial_m": 1.529
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6578195,
+          3.5758802
+        ]
+      },
+      "properties": {
+        "no_sampel": 32,
+        "nama_sekolah": "SD Negeri Percobaan",
+        "dx_m": -1.01,
+        "dy_m": 0.881,
+        "error_radial_m": 1.34
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6941762,
+          3.5955537
+        ]
+      },
+      "properties": {
+        "no_sampel": 33,
+        "nama_sekolah": "Perguruan Husni Thamrin",
+        "dx_m": -0.708,
+        "dy_m": 0.067,
+        "error_radial_m": 0.711
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6875418,
+          3.7837157
+        ]
+      },
+      "properties": {
+        "no_sampel": 34,
+        "nama_sekolah": "SD Swasta Hangtuah",
+        "dx_m": -2.446,
+        "dy_m": -0.963,
+        "error_radial_m": 2.629
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6633537,
+          3.6387042
+        ]
+      },
+      "properties": {
+        "no_sampel": 35,
+        "nama_sekolah": "SDN 060947",
+        "dx_m": -0.091,
+        "dy_m": -0.591,
+        "error_radial_m": 0.598
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6626448,
+          3.5277561
+        ]
+      },
+      "properties": {
+        "no_sampel": 36,
+        "nama_sekolah": "Sekolah Santo Ignasius Medan",
+        "dx_m": 1.587,
+        "dy_m": -1.315,
+        "error_radial_m": 2.061
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7311234,
+          3.5954053
+        ]
+      },
+      "properties": {
+        "no_sampel": 37,
+        "nama_sekolah": "SD Negeri 064974",
+        "dx_m": 0.272,
+        "dy_m": -1.096,
+        "error_radial_m": 1.129
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6632387,
+          3.6385498
+        ]
+      },
+      "properties": {
+        "no_sampel": 38,
+        "nama_sekolah": "SDN 060947",
+        "dx_m": -0.032,
+        "dy_m": 0.522,
+        "error_radial_m": 0.523
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6669406,
+          3.6151275
+        ]
+      },
+      "properties": {
+        "no_sampel": 39,
+        "nama_sekolah": "Sekolah Sampel #39",
+        "dx_m": 1.99,
+        "dy_m": -0.064,
+        "error_radial_m": 1.991
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6668551,
+          3.5950809
+        ]
+      },
+      "properties": {
+        "no_sampel": 40,
+        "nama_sekolah": "SMP - SMA Kristen Kalam Kudus 1 Medan",
+        "dx_m": -0.432,
+        "dy_m": -2.987,
+        "error_radial_m": 3.018
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6855077,
+          3.60584
+        ]
+      },
+      "properties": {
+        "no_sampel": 41,
+        "nama_sekolah": "Noble School",
+        "dx_m": 0.253,
+        "dy_m": -1.406,
+        "error_radial_m": 1.429
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6912681,
+          3.6925522
+        ]
+      },
+      "properties": {
+        "no_sampel": 42,
+        "nama_sekolah": "Yayasan Pendidikan Harvard SD - SMP - SMA - SMK",
+        "dx_m": 1.414,
+        "dy_m": 0.855,
+        "error_radial_m": 1.652
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7087739,
+          3.6221883
+        ]
+      },
+      "properties": {
+        "no_sampel": 43,
+        "nama_sekolah": "SD Islam Terpadu Yayasan Ummi Aida",
+        "dx_m": 0.896,
+        "dy_m": -1.198,
+        "error_radial_m": 1.496
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7219501,
+          3.5972481
+        ]
+      },
+      "properties": {
+        "no_sampel": 44,
+        "nama_sekolah": "Yayasan Perguruan Budisatrya",
+        "dx_m": 0.501,
+        "dy_m": 0.91,
+        "error_radial_m": 1.039
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6596271,
+          3.5774379
+        ]
+      },
+      "properties": {
+        "no_sampel": 45,
+        "nama_sekolah": "Bimbel Talenta Victory Institute",
+        "dx_m": 1.653,
+        "dy_m": 2.215,
+        "error_radial_m": 2.764
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6361296,
+          3.6139951
+        ]
+      },
+      "properties": {
+        "no_sampel": 46,
+        "nama_sekolah": "SD Negeri",
+        "dx_m": 2.425,
+        "dy_m": -1.253,
+        "error_radial_m": 2.73
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6565662,
+          3.6813694
+        ]
+      },
+      "properties": {
+        "no_sampel": 47,
+        "nama_sekolah": "SD Negeri 067248",
+        "dx_m": -0.933,
+        "dy_m": -0.842,
+        "error_radial_m": 1.257
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6925871,
+          3.5470245
+        ]
+      },
+      "properties": {
+        "no_sampel": 48,
+        "nama_sekolah": "Madrasah Al Falah",
+        "dx_m": 0.983,
+        "dy_m": 0.575,
+        "error_radial_m": 1.139
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6984122,
+          3.5653222
+        ]
+      },
+      "properties": {
+        "no_sampel": 49,
+        "nama_sekolah": "SMAN 5 Medan",
+        "dx_m": 2.226,
+        "dy_m": -0.284,
+        "error_radial_m": 2.244
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6897249,
+          3.5899912
+        ]
+      },
+      "properties": {
+        "no_sampel": 50,
+        "nama_sekolah": "SMP Negeri 12 Medan",
+        "dx_m": 0.207,
+        "dy_m": 0.715,
+        "error_radial_m": 0.744
+      }
+    }
+  ]
+}
