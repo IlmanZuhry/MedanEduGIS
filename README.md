@@ -60,4 +60,4 @@ MedanEduGIS/
 ├── js/app.js                 # Logika peta Leaflet, grafik & laporan audit
 ├── audit_kualitas.py         # Script perhitungan RMSE, CE90, OA & Kappa
 ├── index.html                # Antarmuka utama Web GIS
-└── README.md                 # Dokumentasi laporan Proyek Tahap 2
+└── README.md                 # Dokumentasi laporan Proyek Tahap 2      
